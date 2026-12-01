@@ -175,7 +175,7 @@ async function loadEpisodes() {
       throw new Error("Podcast feed could not be parsed");
     }
 
-    const episodes = [...feedDocument.querySelectorAll("item")].slice(0, 6);
+    const episodes = [...feedDocument.querySelectorAll("item")].slice(0, 8);
 
     if (!episodes.length) {
       throw new Error("Podcast feed has no episodes");
