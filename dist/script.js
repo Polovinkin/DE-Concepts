@@ -1,6 +1,9 @@
 const yearElement = document.getElementById("year");
 if (yearElement) {
-  yearElement.textContent = new Date().getFullYear();
+  const startYear = 2026;
+  const currentYear = new Date().getFullYear();
+  yearElement.textContent =
+    currentYear > startYear ? `${startYear}–${currentYear}` : String(startYear);
 }
 
 const heroTitle = document.querySelector(".hero-copy h1");
