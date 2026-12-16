@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Browse all episodes of Data Engineering Concepts — clear, practical explanations of databases, pipelines, tools, and frameworks."
+    />
+    <meta name="author" content="Dmitrii Polovinkin" />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <meta name="theme-color" content="#fff7df" />
+    <title>All Episodes — Data Engineering Concepts</title>
+    <link rel="canonical" href="https://deconcepts.com/episodes/" />
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title="Data Engineering Concepts Podcast RSS feed"
+      href="https://anchor.fm/s/116db53dc/podcast/rss"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Data Engineering Concepts" />
+    <meta property="og:title" content="All Episodes — Data Engineering Concepts" />
+    <meta
+      property="og:description"
+      content="Browse all episodes of Data Engineering Concepts — clear, practical explanations of databases, pipelines, tools, and frameworks."
+    />
+    <meta property="og:url" content="https://deconcepts.com/episodes/" />
+    <meta property="og:image" content="https://deconcepts.com/assets/social-card.jpeg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="1200" />
+    <meta property="og:image:alt" content="Data Engineering Concepts podcast cover" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="All Episodes — Data Engineering Concepts" />
+    <meta
+      name="twitter:description"
+      content="Browse all episodes of Data Engineering Concepts — clear, practical explanations of databases, pipelines, tools, and frameworks."
+    />
+    <meta name="twitter:image" content="https://deconcepts.com/assets/social-card.jpeg" />
+    <meta name="twitter:image:alt" content="Data Engineering Concepts podcast cover" />
+    <link rel="icon" type="image/svg+xml" href="/assets/favicons/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicons/favicon-192.png" />
+    <link rel="apple-touch-icon" sizes="192x192" href="/assets/favicons/favicon-192.png" />
+    <link rel="stylesheet" href="/styles.css?v={{CSS_VERSION}}" />
+    <script src="/script.js?v={{JS_VERSION}}" defer></script>
+    <script type="application/ld+json">
+{{EPISODES_JSONLD}}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header>
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="brand-square"></span>
+          <span class="brand-triangle"></span>
+          <span class="brand-circle"></span>
+        </span>
+        <span>Data Engineering Concepts</span>
+      </a>
+      <div class="header-right">
+        <nav class="header-nav" aria-label="Primary">
+          <a class="header-nav-link" href="/episodes/" aria-current="page">Episodes</a>
+        </nav>
+        <span class="header-author">
+          by Dmitrii Polovinkin
+          <a
+            class="header-author-link"
+            href="https://www.linkedin.com/in/dpolovinkin/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Dmitrii Polovinkin on LinkedIn (opens in a new tab)"
+          >↗</a>
+        </span>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-intro">
+        <a class="back-link" href="/">← Back to home</a>
+        <h1>All episodes</h1>
+        <p class="page-intro-copy">
+          {{EPISODE_COUNT}} episodes covering databases, pipelines, tools, and core data engineering concepts — one topic at a time.
+        </p>
+      </section>
+
+      <section class="episodes-section episodes-archive" aria-label="All podcast episodes">
+        <div class="episodes-list" id="episodes-list">
+{{ALL_EPISODES}}
+        </div>
+      </section>
+
+      <div class="support-section">
+        <a
+          class="support-button"
+          href="https://buymeacoffee.com/polovinkin"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span aria-hidden="true">☕</span>
+          <span>Support DE Concepts</span>
+        </a>
+      </div>
+    </main>
+
+    <footer>
+      <p>© <span id="year">2026</span> Dmitrii Polovinkin</p>
+      <p class="legal">Apple and Apple Podcasts are trademarks of Apple Inc., registered in the U.S. and other countries.</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Data Engineering Concepts is an educational podcast about databases, pipelines, tools, and frameworks — explained clearly for listening on the go."
+    />
+    <meta name="author" content="Dmitrii Polovinkin" />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <meta name="theme-color" content="#fff7df" />
+    <title>Data Engineering Concepts — Educational Podcast</title>
+    <link rel="canonical" href="https://deconcepts.com/" />
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title="Data Engineering Concepts Podcast RSS feed"
+      href="https://anchor.fm/s/116db53dc/podcast/rss"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Data Engineering Concepts" />
+    <meta
+      property="og:title"
+      content="Data Engineering Concepts — Educational Podcast"
+    />
+    <meta
+      property="og:description"
+      content="Clear, practical explanations of databases, pipelines, tools, and frameworks for learning data engineering on the go."
+    />
+    <meta property="og:url" content="https://deconcepts.com/" />
+    <meta property="og:image" content="https://deconcepts.com/assets/social-card.jpeg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="1200" />
+    <meta
+      property="og:image:alt"
+      content="Data Engineering Concepts podcast cover"
+    />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary" />
+    <meta
+      name="twitter:title"
+      content="Data Engineering Concepts — Educational Podcast"
+    />
+    <meta
+      name="twitter:description"
+      content="Clear, practical explanations of databases, pipelines, tools, and frameworks for learning data engineering on the go."
+    />
+    <meta name="twitter:image" content="https://deconcepts.com/assets/social-card.jpeg" />
+    <meta
+      name="twitter:image:alt"
+      content="Data Engineering Concepts podcast cover"
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="/assets/favicons/favicon.svg"
+    />
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicons/favicon-192.png" />
+    <link rel="apple-touch-icon" sizes="192x192" href="/assets/favicons/favicon-192.png" />
+    <link rel="stylesheet" href="/styles.css?v={{CSS_VERSION}}" />
+    <script src="/script.js?v={{JS_VERSION}}" defer></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://deconcepts.com/#website",
+            "url": "https://deconcepts.com/",
+            "name": "Data Engineering Concepts",
+            "description": "An educational podcast about databases, pipelines, tools, and frameworks for learning data engineering on the go.",
+            "inLanguage": "en",
+            "publisher": { "@id": "https://deconcepts.com/#author" },
+            "mainEntity": { "@id": "https://deconcepts.com/#podcast" }
+          },
+          {
+            "@type": "PodcastSeries",
+            "@id": "https://deconcepts.com/#podcast",
+            "url": "https://deconcepts.com/",
+            "name": "Data Engineering Concepts",
+            "description": "An educational podcast about the tools, technologies, and ideas that data engineers work with every day.",
+            "inLanguage": "en",
+            "image": {
+              "@type": "ImageObject",
+              "url": "https://deconcepts.com/assets/cover.webp",
+              "width": 1254,
+              "height": 1254
+            },
+            "webFeed": "https://anchor.fm/s/116db53dc/podcast/rss",
+            "author": { "@id": "https://deconcepts.com/#author" },
+            "sameAs": [
+              "https://podcasts.apple.com/us/podcast/data-engineering-concepts/id6808897527",
+              "https://open.spotify.com/show/27ExB9mnzCWgOIs74cgUX7",
+              "https://music.youtube.com/playlist?list=PLMziIb5MwxrU",
+              "https://music.amazon.com/podcasts/cd0a5a53-a0a9-44b3-9e11-7b5ceadb1a40/data-engineering-concepts"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://deconcepts.com/#author",
+            "name": "Dmitrii Polovinkin",
+            "url": "https://deconcepts.com/#author",
+            "sameAs": "https://www.linkedin.com/in/dpolovinkin/"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header>
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="brand-square"></span>
+          <span class="brand-triangle"></span>
+          <span class="brand-circle"></span>
+        </span>
+        <span>Data Engineering Concepts</span>
+      </a>
+      <div class="header-right">
+        <nav class="header-nav" aria-label="Primary">
+          <a class="header-nav-link" href="/episodes/">Episodes</a>
+        </nav>
+        <span class="header-author">
+          by Dmitrii Polovinkin
+          <a
+            class="header-author-link"
+            href="https://www.linkedin.com/in/dpolovinkin/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Dmitrii Polovinkin on LinkedIn (opens in a new tab)"
+          >↗</a>
+        </span>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <figure class="hero-cover">
+          <img
+            src="/assets/cover.webp"
+            alt="Data Engineering Concepts podcast cover"
+            width="1254"
+            height="1254"
+          />
+        </figure>
+        <div class="hero-copy">
+          <h1>
+            <span class="hero-title-line">Educational podcast about</span><br class="hero-title-break-mobile" />
+            <span class="hero-title-line">the world of<br class="hero-title-break-desktop" />
+            <em>Data Engineering</em></span>
+          </h1>
+          <p>
+            First purely educational podcast about field of DE in English.
+            Listen to a clear, practical explanations of the tools, technologies, and ideas - one topic at a time.
+            No screen required. Based on 7+ years of real-world experience.
+          </p>
+        </div>
+      </section>
+
+      <section class="listen-section" id="listen">
+        <p class="listen-cta">Subscribe and start learning!</p>
+        <div class="platform-links" aria-label="Podcast platforms">
+          <a
+            class="apple-podcasts-badge"
+            href="https://podcasts.apple.com/us/podcast/data-engineering-concepts/id6808897527"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img
+              src="/assets/providers/Apple_Podcasts_Listen_Badge_RGB.svg"
+              alt="Listen on Apple Podcasts"
+            />
+          </a>
+          <a
+            class="spotify-badge"
+            href="https://open.spotify.com/show/27ExB9mnzCWgOIs74cgUX7"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img
+              src="/assets/providers/spotify-podcast-badge-blk.png"
+              alt="Listen on Spotify"
+            />
+          </a>
+          <a
+            class="youtube-badge"
+            href="https://music.youtube.com/playlist?list=PLMziIb5MwxrU"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img
+              src="/assets/providers/AvailableonYouTube-black-SVG.svg"
+              alt="Watch on YouTube"
+            />
+          </a>
+          <a
+            class="amazon-music-badge"
+            href="https://music.amazon.com/podcasts/cd0a5a53-a0a9-44b3-9e11-7b5ceadb1a40/data-engineering-concepts"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img
+              src="/assets/providers/Amazon_Podcast_Badge_Black.png"
+              alt="Listen on Amazon Music"
+            />
+          </a>
+          <a
+            id="copy-rss-feed"
+            class="rss-feed-badge"
+            href="https://anchor.fm/s/116db53dc/podcast/rss"
+            aria-label="Copy RSS feed URL"
+          >
+            <img
+              src="/assets/providers/RSS Feed.svg"
+              alt=""
+              aria-hidden="true"
+            />
+          </a>
+        </div>
+      </section>
+
+      <section class="episodes-section" id="latest-episodes">
+        <div class="episodes-heading">
+          <h2>Latest episodes</h2>
+        </div>
+        <div class="episodes-list" id="episodes-list">
+{{LATEST_EPISODES}}
+        </div>
+        <div class="episodes-footer">
+          <a class="all-episodes-button" href="/episodes/">
+            <span>View all {{EPISODE_COUNT}} episodes</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="info-section" id="author">
+        <span class="section-shape section-shape-square" aria-hidden="true"></span>
+        <h2>About the author</h2>
+        <div>
+          <p>
+            Hi! Podcast is made by me, <a
+              class="author-link"
+              href="https://www.linkedin.com/in/dpolovinkin/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >Dmitrii Polovinkin</a>, data engineer with more than seven years of
+            development experience across logistics, fintech, telecom, and retail.
+          </p>
+          <p>
+            The podcast is based on real experience and a my personal knowledge base built over
+            years of experience and learning. Every episode is researched, written, and narrated by
+            me personally.
+          </p>
+          <p>
+            I value authenticity, so I don't use AI to write my scenarios for me - you won't hear any Claudisms here. Any sort of AI is only used to research topics and fact-check beforehand.
+          </p>
+        </div>
+      </section>
+
+      <section class="info-section" id="episodes">
+        <span class="section-shape section-shape-triangle" aria-hidden="true"></span>
+        <h2>What the episodes cover</h2>
+        <div>
+          <p>
+            System is simple - each episode focuses on a single data engineering concept, database, framework,
+            or tool.
+          </p>
+          <p>
+            You’ll learn what it is, why it exists, where it fits, how it works, and what
+            is worth remembering for real work - and interviews as well.
+          </p>
+        </div>
+      </section>
+
+      <section class="info-section" id="audience">
+        <span class="section-shape section-shape-circle" aria-hidden="true"></span>
+        <h2>Who it’s for?</h2>
+        <div>
+          <p>
+            Data engineers who want stronger foundations, plus data scientists, ML and AI engineers,
+            DevOps engineers, and backend developers who work with data systems.
+          </p>
+          <p>
+            It’ll also be helpful to aspiring data engineers, and anyone preparing to enter this field
+            to build a practical, interview-ready understanding of various topics.
+          </p>
+        </div>
+      </section>
+
+      <div class="support-section">
+        <a
+          class="support-button"
+          href="https://buymeacoffee.com/polovinkin"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span aria-hidden="true">☕</span>
+          <span>Support DE Concepts</span>
+        </a>
+      </div>
+
+    </main>
+
+    <footer>
+      <p>© <span id="year">2026</span> Dmitrii Polovinkin</p>
+      <p class="legal">Apple and Apple Podcasts are trademarks of Apple Inc., registered in the U.S. and other countries.</p>
+    </footer>
+  </body>
+</html>

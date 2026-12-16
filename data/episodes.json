@@ -1,0 +1,122 @@
+[
+  {
+    "guid": "5002476b-bd39-456d-8376-7cde816f159a",
+    "title": "Slowly Changing Dimensions Explained",
+    "date": "2026-11-30",
+    "duration": "00:28:45",
+    "summary": "How to track historical changes in dimension tables in Kimball data warehousing — covering SCD Types 0 through 6, surrogate keys, and real-world trade-offs.",
+    "links": {
+      "apple": "https://podcasts.apple.com/us/podcast/slowly-changing-dimensions-explained/id6808897527?i=1000804857063",
+      "spotify": "https://podcasters.spotify.com/pod/show/polovinkin/episodes/Slowly-Changing-Dimensions-Explained-e3t8vh0",
+      "youtube": ""
+    }
+  },
+  {
+    "guid": "76676503-f674-4f22-a223-28c1e7770192",
+    "title": "Transaction Isolation Levels Explained: Anomalies and How Databases Stay Consistent",
+    "date": "2026-11-05",
+    "duration": "00:22:57",
+    "summary": "What happens when concurrent transactions hit the same data: dirty reads, lost updates, phantom reads, and the four standard isolation levels that prevent them.",
+    "links": {
+      "apple": "https://podcasts.apple.com/us/podcast/transaction-isolation-levels-explained-anomalies-and/id6808897527?i=1000800040799",
+      "spotify": "https://podcasters.spotify.com/pod/show/polovinkin/episodes/Transaction-Isolation-Levels-Explained-Anomalies-and-How-Databases-Stay-Consistent-e3rd94j",
+      "youtube": ""
+    }
+  },
+  {
+    "guid": "1a30a624-5beb-420b-8ae5-9eae0b3f4f26",
+    "title": "Database Replication Explained: Types, Strategies & Trade-offs",
+    "date": "2026-10-29",
+    "duration": "00:23:50",
+    "summary": "How database replication improves availability and read scalability, comparing leader-follower, multi-leader, and leaderless approaches along with their trade-offs.",
+    "links": {
+      "apple": "https://podcasts.apple.com/us/podcast/database-replication-explained-types-strategies-trade/id6808897527?i=1000798716159",
+      "spotify": "https://podcasters.spotify.com/pod/show/polovinkin/episodes/Database-Replication-Explained-Types--Strategies--Trade-offs-e3rbhvj",
+      "youtube": ""
+    }
+  },
+  {
+    "guid": "48c8bb52-f90b-43bd-9a95-e9376b822b6f",
+    "title": "Database Normalization Explained: Normal Forms & Trade-offs",
+    "date": "2026-10-20",
+    "duration": "00:28:39",
+    "summary": "A practical breakdown of 1NF through 5NF and BCNF, why redundancy causes anomalies, and when denormalization actually makes more sense.",
+    "links": {
+      "apple": "https://podcasts.apple.com/us/podcast/database-normalization-explained-normal-forms-trade-offs/id6808897527?i=1000797273750",
+      "spotify": "https://podcasters.spotify.com/pod/show/polovinkin/episodes/Database-Normalization-Explained-Normal-Forms--Trade-offs-e3qq0ks",
+      "youtube": ""
+    }
+  },
+  {
+    "guid": "1d250f2e-a8e7-448e-9193-7a49efae33ef",
+    "title": "CAP Theorem Explained",
+    "date": "2026-10-15",
+    "duration": "00:10:37",
+    "summary": "Consistency, Availability, and Partition Tolerance in distributed systems — how CP and AP systems behave under network failures, plus the PACELC extension.",
+    "links": {
+      "apple": "https://podcasts.apple.com/us/podcast/cap-theorem-explained/id6808897527?i=1000796446613",
+      "spotify": "https://podcasters.spotify.com/pod/show/polovinkin/episodes/CAP-Theorem-Explained-e3q9j8d",
+      "youtube": ""
+    }
+  },
+  {
+    "guid": "a2a19083-d80f-4b46-88dd-0b9486d9e4b2",
+    "title": "Medallion Architecture Explained",
+    "date": "2026-10-10",
+    "duration": "00:10:50",
+    "summary": "How Bronze, Silver, and Gold layers organize raw data into analytics-ready datasets in modern lakehouses, and how this compares to classic data warehouses.",
+    "links": {
+      "apple": "https://podcasts.apple.com/us/podcast/medallion-architecture-explained/id6808897527?i=1000794603625",
+      "spotify": "https://podcasters.spotify.com/pod/show/polovinkin/episodes/Medallion-Architecture-Explained-e3q9hhv",
+      "youtube": ""
+    }
+  },
+  {
+    "guid": "9d745f47-6183-4d29-bcc1-4c7d950b6cb9",
+    "title": "Data Systems Requirements: What to Define Before You Build",
+    "date": "2026-09-29",
+    "duration": "00:21:54",
+    "summary": "A checklist of key requirements to nail down before designing a data system — from volume, latency, and RTO/RPO to retention, compliance, and budget.",
+    "links": {
+      "apple": "https://podcasts.apple.com/us/podcast/data-systems-requirements-what-to-define-before-you-build/id6808897527?i=1000792150509",
+      "spotify": "https://podcasters.spotify.com/pod/show/polovinkin/episodes/Data-Systems-Requirements-What-to-Define-Before-You-Build-e3pdqdp",
+      "youtube": ""
+    }
+  },
+  {
+    "guid": "461d05f8-da43-4b4f-810f-684355063acb",
+    "title": "Database Indexes: How They Work and their Main Types",
+    "date": "2026-09-23",
+    "duration": "00:24:41",
+    "summary": "How indexes speed up queries and what they cost on writes — covering B-tree, B+ tree, hash, bitmap, clustered, composite, and covering indexes.",
+    "links": {
+      "apple": "https://podcasts.apple.com/us/podcast/database-indexes-how-they-work-and-their-main-types/id6808897527?i=1000791315378",
+      "spotify": "https://podcasters.spotify.com/pod/show/polovinkin/episodes/Database-Indexes-How-They-Work-and-their-Main-Types-e3p9qb2",
+      "youtube": ""
+    }
+  },
+  {
+    "guid": "914ca248-6544-4dfb-9d55-151e8f5f7728",
+    "title": "Apache Airflow: Core Concepts and Building Blocks",
+    "date": "2026-09-16",
+    "duration": "00:29:15",
+    "summary": "What Apache Airflow is, when it makes sense to use it, and how its core building blocks — DAGs, tasks, operators, and runs — fit together.",
+    "links": {
+      "apple": "https://podcasts.apple.com/us/podcast/apache-airflow-core-concepts-and-building-blocks/id6808897527?i=1000789989490",
+      "spotify": "https://podcasters.spotify.com/pod/show/polovinkin/episodes/Apache-Airflow-Core-Concepts-and-Building-Blocks-e3ottkj",
+      "youtube": ""
+    }
+  },
+  {
+    "guid": "85f3bb1e-dcaf-4f88-915e-cbddc44ea4ee",
+    "title": "Welcome to Data Engineering Concepts!",
+    "date": "2026-09-05",
+    "duration": "00:09:36",
+    "summary": "An introduction to the podcast: why I started it, who it is for, what topics we will cover, and how each episode breaks down a single data engineering concept.",
+    "links": {
+      "apple": "https://podcasts.apple.com/us/podcast/welcome-to-data-engineering-concepts/id6808897527?i=1000787970008",
+      "spotify": "https://podcasters.spotify.com/pod/show/polovinkin/episodes/Welcome-to-Data-Engineering-Concepts-e3oc8ne",
+      "youtube": ""
+    }
+  }
+]

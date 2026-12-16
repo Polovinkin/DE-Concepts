@@ -58,12 +58,12 @@
     <link
       rel="icon"
       type="image/svg+xml"
-      href="assets/favicons/favicon.svg"
+      href="/assets/favicons/favicon.svg"
     />
-    <link rel="icon" type="image/png" sizes="192x192" href="assets/favicons/favicon-192.png" />
-    <link rel="apple-touch-icon" sizes="192x192" href="assets/favicons/favicon-192.png" />
-    <link rel="stylesheet" href="styles.css?v=cad9b093d504" />
-    <script src="script.js?v=f829a7fb23e8" defer></script>
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicons/favicon-192.png" />
+    <link rel="apple-touch-icon" sizes="192x192" href="/assets/favicons/favicon-192.png" />
+    <link rel="stylesheet" href="/styles.css?v=467a9459c739" />
+    <script src="/script.js?v=b7da4413f6a0" defer></script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -115,31 +115,36 @@
     <a class="skip-link" href="#main">Skip to content</a>
 
     <header>
-      <div class="brand">
+      <a class="brand" href="/">
         <span class="brand-mark" aria-hidden="true">
           <span class="brand-square"></span>
           <span class="brand-triangle"></span>
           <span class="brand-circle"></span>
         </span>
         <span>Data Engineering Concepts</span>
+      </a>
+      <div class="header-right">
+        <nav class="header-nav" aria-label="Primary">
+          <a class="header-nav-link" href="/episodes/">Episodes</a>
+        </nav>
+        <span class="header-author">
+          by Dmitrii Polovinkin
+          <a
+            class="header-author-link"
+            href="https://www.linkedin.com/in/dpolovinkin/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Dmitrii Polovinkin on LinkedIn (opens in a new tab)"
+          >↗</a>
+        </span>
       </div>
-      <span class="header-author">
-        by Dmitrii Polovinkin
-        <a
-          class="header-author-link"
-          href="https://www.linkedin.com/in/dpolovinkin/"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Dmitrii Polovinkin on LinkedIn (opens in a new tab)"
-        >↗</a>
-      </span>
     </header>
 
     <main id="main">
       <section class="hero" id="top">
         <figure class="hero-cover">
           <img
-            src="assets/cover.webp"
+            src="/assets/cover.webp"
             alt="Data Engineering Concepts podcast cover"
             width="1254"
             height="1254"
@@ -152,7 +157,7 @@
             <em>Data Engineering</em></span>
           </h1>
           <p>
-            First purely educational podcast about field of DE in English. 
+            First purely educational podcast about field of DE in English.
             Listen to a clear, practical explanations of the tools, technologies, and ideas - one topic at a time.
             No screen required. Based on 7+ years of real-world experience.
           </p>
@@ -169,7 +174,7 @@
             rel="noopener noreferrer"
           >
             <img
-              src="assets/providers/Apple_Podcasts_Listen_Badge_RGB.svg"
+              src="/assets/providers/Apple_Podcasts_Listen_Badge_RGB.svg"
               alt="Listen on Apple Podcasts"
             />
           </a>
@@ -180,7 +185,7 @@
             rel="noopener noreferrer"
           >
             <img
-              src="assets/providers/spotify-podcast-badge-blk.png"
+              src="/assets/providers/spotify-podcast-badge-blk.png"
               alt="Listen on Spotify"
             />
           </a>
@@ -191,7 +196,7 @@
             rel="noopener noreferrer"
           >
             <img
-              src="assets/providers/AvailableonYouTube-black-SVG.svg"
+              src="/assets/providers/AvailableonYouTube-black-SVG.svg"
               alt="Watch on YouTube"
             />
           </a>
@@ -202,7 +207,7 @@
             rel="noopener noreferrer"
           >
             <img
-              src="assets/providers/Amazon_Podcast_Badge_Black.png"
+              src="/assets/providers/Amazon_Podcast_Badge_Black.png"
               alt="Listen on Amazon Music"
             />
           </a>
@@ -213,7 +218,7 @@
             aria-label="Copy RSS feed URL"
           >
             <img
-              src="assets/providers/RSS Feed.svg"
+              src="/assets/providers/RSS Feed.svg"
               alt=""
               aria-hidden="true"
             />
@@ -225,14 +230,83 @@
         <div class="episodes-heading">
           <h2>Latest episodes</h2>
         </div>
-        <div
-          class="episodes-list"
-          id="episodes-list"
-          aria-live="polite"
-        >
-          <noscript>
-            <p class="episodes-status">The episode list can’t load without JavaScript. You can find all episodes on your preferred platform using the buttons above.</p>
-          </noscript>
+        <div class="episodes-list" id="episodes-list">
+          <article class="episode-card">
+            <p class="episode-meta">
+              <time class="episode-date" datetime="2026-11-30">Nov 30, 2026</time>
+              <span class="episode-duration">28 min<span class="episode-duration-suffix"> long</span></span>
+            </p>
+            <div class="episode-content">
+              <h3>Slowly Changing Dimensions Explained</h3>
+              <p class="episode-summary">How to track historical changes in dimension tables in Kimball data warehousing — covering SCD Types 0 through 6, surrogate keys, and real-world trade-offs.</p>
+              <div class="episode-links">
+                <a class="episode-link episode-link-apple" href="https://podcasts.apple.com/us/podcast/slowly-changing-dimensions-explained/id6808897527?i=1000804857063" target="_blank" rel="noopener noreferrer" aria-label="Listen to Slowly Changing Dimensions Explained on Apple Podcasts"><svg class="episode-link-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.54 19.35c.26-.88.62-2.07.75-2.6a7.3 7.3 0 1 1 5.58 0c.13.53.49 1.72.75 2.6A10 10 0 0 0 12 2zm0 4.3a5.7 5.7 0 0 0-3.68 10.05c.16-.58.36-1.26.47-1.69a4.1 4.1 0 1 1 6.42 0c.11.43.31 1.11.47 1.69A5.7 5.7 0 0 0 12 6.3zm0 3.7a2.1 2.1 0 1 0 0 4.2 2.1 2.1 0 0 0 0-4.2zm0 5.3c-1.28 0-2.18.92-1.97 2.26l.66 3.72c.13.72.64 1.22 1.31 1.22s1.18-.5 1.31-1.22l.66-3.72c.21-1.34-.69-2.26-1.97-2.26z"/></svg><span>Apple Podcasts</span></a>
+                <a class="episode-link episode-link-spotify" href="https://podcasters.spotify.com/pod/show/polovinkin/episodes/Slowly-Changing-Dimensions-Explained-e3t8vh0" target="_blank" rel="noopener noreferrer" aria-label="Listen to Slowly Changing Dimensions Explained on Spotify"><svg class="episode-link-icon" viewBox="-2 -2 28 28" fill="currentColor" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.72 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg><span>Spotify</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="episode-card">
+            <p class="episode-meta">
+              <time class="episode-date" datetime="2026-11-05">Nov 5, 2026</time>
+              <span class="episode-duration">22 min<span class="episode-duration-suffix"> long</span></span>
+            </p>
+            <div class="episode-content">
+              <h3>Transaction Isolation Levels Explained: Anomalies and How Databases Stay Consistent</h3>
+              <p class="episode-summary">What happens when concurrent transactions hit the same data: dirty reads, lost updates, phantom reads, and the four standard isolation levels that prevent them.</p>
+              <div class="episode-links">
+                <a class="episode-link episode-link-apple" href="https://podcasts.apple.com/us/podcast/transaction-isolation-levels-explained-anomalies-and/id6808897527?i=1000800040799" target="_blank" rel="noopener noreferrer" aria-label="Listen to Transaction Isolation Levels Explained: Anomalies and How Databases Stay Consistent on Apple Podcasts"><svg class="episode-link-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.54 19.35c.26-.88.62-2.07.75-2.6a7.3 7.3 0 1 1 5.58 0c.13.53.49 1.72.75 2.6A10 10 0 0 0 12 2zm0 4.3a5.7 5.7 0 0 0-3.68 10.05c.16-.58.36-1.26.47-1.69a4.1 4.1 0 1 1 6.42 0c.11.43.31 1.11.47 1.69A5.7 5.7 0 0 0 12 6.3zm0 3.7a2.1 2.1 0 1 0 0 4.2 2.1 2.1 0 0 0 0-4.2zm0 5.3c-1.28 0-2.18.92-1.97 2.26l.66 3.72c.13.72.64 1.22 1.31 1.22s1.18-.5 1.31-1.22l.66-3.72c.21-1.34-.69-2.26-1.97-2.26z"/></svg><span>Apple Podcasts</span></a>
+                <a class="episode-link episode-link-spotify" href="https://podcasters.spotify.com/pod/show/polovinkin/episodes/Transaction-Isolation-Levels-Explained-Anomalies-and-How-Databases-Stay-Consistent-e3rd94j" target="_blank" rel="noopener noreferrer" aria-label="Listen to Transaction Isolation Levels Explained: Anomalies and How Databases Stay Consistent on Spotify"><svg class="episode-link-icon" viewBox="-2 -2 28 28" fill="currentColor" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.72 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg><span>Spotify</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="episode-card">
+            <p class="episode-meta">
+              <time class="episode-date" datetime="2026-10-29">Oct 29, 2026</time>
+              <span class="episode-duration">23 min<span class="episode-duration-suffix"> long</span></span>
+            </p>
+            <div class="episode-content">
+              <h3>Database Replication Explained: Types, Strategies &amp; Trade-offs</h3>
+              <p class="episode-summary">How database replication improves availability and read scalability, comparing leader-follower, multi-leader, and leaderless approaches along with their trade-offs.</p>
+              <div class="episode-links">
+                <a class="episode-link episode-link-apple" href="https://podcasts.apple.com/us/podcast/database-replication-explained-types-strategies-trade/id6808897527?i=1000798716159" target="_blank" rel="noopener noreferrer" aria-label="Listen to Database Replication Explained: Types, Strategies &amp; Trade-offs on Apple Podcasts"><svg class="episode-link-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.54 19.35c.26-.88.62-2.07.75-2.6a7.3 7.3 0 1 1 5.58 0c.13.53.49 1.72.75 2.6A10 10 0 0 0 12 2zm0 4.3a5.7 5.7 0 0 0-3.68 10.05c.16-.58.36-1.26.47-1.69a4.1 4.1 0 1 1 6.42 0c.11.43.31 1.11.47 1.69A5.7 5.7 0 0 0 12 6.3zm0 3.7a2.1 2.1 0 1 0 0 4.2 2.1 2.1 0 0 0 0-4.2zm0 5.3c-1.28 0-2.18.92-1.97 2.26l.66 3.72c.13.72.64 1.22 1.31 1.22s1.18-.5 1.31-1.22l.66-3.72c.21-1.34-.69-2.26-1.97-2.26z"/></svg><span>Apple Podcasts</span></a>
+                <a class="episode-link episode-link-spotify" href="https://podcasters.spotify.com/pod/show/polovinkin/episodes/Database-Replication-Explained-Types--Strategies--Trade-offs-e3rbhvj" target="_blank" rel="noopener noreferrer" aria-label="Listen to Database Replication Explained: Types, Strategies &amp; Trade-offs on Spotify"><svg class="episode-link-icon" viewBox="-2 -2 28 28" fill="currentColor" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.72 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg><span>Spotify</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="episode-card">
+            <p class="episode-meta">
+              <time class="episode-date" datetime="2026-10-20">Oct 20, 2026</time>
+              <span class="episode-duration">28 min<span class="episode-duration-suffix"> long</span></span>
+            </p>
+            <div class="episode-content">
+              <h3>Database Normalization Explained: Normal Forms &amp; Trade-offs</h3>
+              <p class="episode-summary">A practical breakdown of 1NF through 5NF and BCNF, why redundancy causes anomalies, and when denormalization actually makes more sense.</p>
+              <div class="episode-links">
+                <a class="episode-link episode-link-apple" href="https://podcasts.apple.com/us/podcast/database-normalization-explained-normal-forms-trade-offs/id6808897527?i=1000797273750" target="_blank" rel="noopener noreferrer" aria-label="Listen to Database Normalization Explained: Normal Forms &amp; Trade-offs on Apple Podcasts"><svg class="episode-link-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.54 19.35c.26-.88.62-2.07.75-2.6a7.3 7.3 0 1 1 5.58 0c.13.53.49 1.72.75 2.6A10 10 0 0 0 12 2zm0 4.3a5.7 5.7 0 0 0-3.68 10.05c.16-.58.36-1.26.47-1.69a4.1 4.1 0 1 1 6.42 0c.11.43.31 1.11.47 1.69A5.7 5.7 0 0 0 12 6.3zm0 3.7a2.1 2.1 0 1 0 0 4.2 2.1 2.1 0 0 0 0-4.2zm0 5.3c-1.28 0-2.18.92-1.97 2.26l.66 3.72c.13.72.64 1.22 1.31 1.22s1.18-.5 1.31-1.22l.66-3.72c.21-1.34-.69-2.26-1.97-2.26z"/></svg><span>Apple Podcasts</span></a>
+                <a class="episode-link episode-link-spotify" href="https://podcasters.spotify.com/pod/show/polovinkin/episodes/Database-Normalization-Explained-Normal-Forms--Trade-offs-e3qq0ks" target="_blank" rel="noopener noreferrer" aria-label="Listen to Database Normalization Explained: Normal Forms &amp; Trade-offs on Spotify"><svg class="episode-link-icon" viewBox="-2 -2 28 28" fill="currentColor" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.72 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg><span>Spotify</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="episode-card">
+            <p class="episode-meta">
+              <time class="episode-date" datetime="2026-10-15">Oct 15, 2026</time>
+              <span class="episode-duration">10 min<span class="episode-duration-suffix"> long</span></span>
+            </p>
+            <div class="episode-content">
+              <h3>CAP Theorem Explained</h3>
+              <p class="episode-summary">Consistency, Availability, and Partition Tolerance in distributed systems — how CP and AP systems behave under network failures, plus the PACELC extension.</p>
+              <div class="episode-links">
+                <a class="episode-link episode-link-apple" href="https://podcasts.apple.com/us/podcast/cap-theorem-explained/id6808897527?i=1000796446613" target="_blank" rel="noopener noreferrer" aria-label="Listen to CAP Theorem Explained on Apple Podcasts"><svg class="episode-link-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.54 19.35c.26-.88.62-2.07.75-2.6a7.3 7.3 0 1 1 5.58 0c.13.53.49 1.72.75 2.6A10 10 0 0 0 12 2zm0 4.3a5.7 5.7 0 0 0-3.68 10.05c.16-.58.36-1.26.47-1.69a4.1 4.1 0 1 1 6.42 0c.11.43.31 1.11.47 1.69A5.7 5.7 0 0 0 12 6.3zm0 3.7a2.1 2.1 0 1 0 0 4.2 2.1 2.1 0 0 0 0-4.2zm0 5.3c-1.28 0-2.18.92-1.97 2.26l.66 3.72c.13.72.64 1.22 1.31 1.22s1.18-.5 1.31-1.22l.66-3.72c.21-1.34-.69-2.26-1.97-2.26z"/></svg><span>Apple Podcasts</span></a>
+                <a class="episode-link episode-link-spotify" href="https://podcasters.spotify.com/pod/show/polovinkin/episodes/CAP-Theorem-Explained-e3q9j8d" target="_blank" rel="noopener noreferrer" aria-label="Listen to CAP Theorem Explained on Spotify"><svg class="episode-link-icon" viewBox="-2 -2 28 28" fill="currentColor" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.72 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg><span>Spotify</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="episodes-footer">
+          <a class="all-episodes-button" href="/episodes/">
+            <span>View all 10 episodes</span>
+            <span aria-hidden="true">→</span>
+          </a>
         </div>
       </section>
 

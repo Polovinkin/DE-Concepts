@@ -5,9 +5,13 @@
 >
   <url>
     <loc>https://deconcepts.com/</loc>
-    <lastmod>2026-09-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <image:image>
       <image:loc>https://deconcepts.com/assets/cover.webp</image:loc>
     </image:image>
+  </url>
+  <url>
+    <loc>https://deconcepts.com/episodes/</loc>
+    <lastmod>2026-11-30</lastmod>
   </url>
 </urlset>

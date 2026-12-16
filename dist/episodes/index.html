@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Browse all episodes of Data Engineering Concepts — clear, practical explanations of databases, pipelines, tools, and frameworks."
+    />
+    <meta name="author" content="Dmitrii Polovinkin" />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <meta name="theme-color" content="#fff7df" />
+    <title>All Episodes — Data Engineering Concepts</title>
+    <link rel="canonical" href="https://deconcepts.com/episodes/" />
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title="Data Engineering Concepts Podcast RSS feed"
+      href="https://anchor.fm/s/116db53dc/podcast/rss"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Data Engineering Concepts" />
+    <meta property="og:title" content="All Episodes — Data Engineering Concepts" />
+    <meta
+      property="og:description"
+      content="Browse all episodes of Data Engineering Concepts — clear, practical explanations of databases, pipelines, tools, and frameworks."
+    />
+    <meta property="og:url" content="https://deconcepts.com/episodes/" />
+    <meta property="og:image" content="https://deconcepts.com/assets/social-card.jpeg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="1200" />
+    <meta property="og:image:alt" content="Data Engineering Concepts podcast cover" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="All Episodes — Data Engineering Concepts" />
+    <meta
+      name="twitter:description"
+      content="Browse all episodes of Data Engineering Concepts — clear, practical explanations of databases, pipelines, tools, and frameworks."
+    />
+    <meta name="twitter:image" content="https://deconcepts.com/assets/social-card.jpeg" />
+    <meta name="twitter:image:alt" content="Data Engineering Concepts podcast cover" />
+    <link rel="icon" type="image/svg+xml" href="/assets/favicons/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicons/favicon-192.png" />
+    <link rel="apple-touch-icon" sizes="192x192" href="/assets/favicons/favicon-192.png" />
+    <link rel="stylesheet" href="/styles.css?v=467a9459c739" />
+    <script src="/script.js?v=b7da4413f6a0" defer></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "All Episodes — Data Engineering Concepts",
+  "url": "https://deconcepts.com/episodes/",
+  "isPartOf": {
+    "@id": "https://deconcepts.com/#website"
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "numberOfItems": 10,
+    "itemListElement": [
+      {
+        "@type": "PodcastEpisode",
+        "position": 1,
+        "name": "Slowly Changing Dimensions Explained",
+        "datePublished": "2026-11-30",
+        "description": "How to track historical changes in dimension tables in Kimball data warehousing — covering SCD Types 0 through 6, surrogate keys, and real-world trade-offs.",
+        "url": "https://podcasts.apple.com/us/podcast/slowly-changing-dimensions-explained/id6808897527?i=1000804857063",
+        "partOfSeries": {
+          "@id": "https://deconcepts.com/#podcast"
+        },
+        "timeRequired": "PT28M45S"
+      },
+      {
+        "@type": "PodcastEpisode",
+        "position": 2,
+        "name": "Transaction Isolation Levels Explained: Anomalies and How Databases Stay Consistent",
+        "datePublished": "2026-11-05",
+        "description": "What happens when concurrent transactions hit the same data: dirty reads, lost updates, phantom reads, and the four standard isolation levels that prevent them.",
+        "url": "https://podcasts.apple.com/us/podcast/transaction-isolation-levels-explained-anomalies-and/id6808897527?i=1000800040799",
+        "partOfSeries": {
+          "@id": "https://deconcepts.com/#podcast"
+        },
+        "timeRequired": "PT22M57S"
+      },
+      {
+        "@type": "PodcastEpisode",
+        "position": 3,
+        "name": "Database Replication Explained: Types, Strategies & Trade-offs",
+        "datePublished": "2026-10-29",
+        "description": "How database replication improves availability and read scalability, comparing leader-follower, multi-leader, and leaderless approaches along with their trade-offs.",
+        "url": "https://podcasts.apple.com/us/podcast/database-replication-explained-types-strategies-trade/id6808897527?i=1000798716159",
+        "partOfSeries": {
+          "@id": "https://deconcepts.com/#podcast"
+        },
+        "timeRequired": "PT23M50S"
+      },
+      {
+        "@type": "PodcastEpisode",
+        "position": 4,
+        "name": "Database Normalization Explained: Normal Forms & Trade-offs",
+        "datePublished": "2026-10-20",
+        "description": "A practical breakdown of 1NF through 5NF and BCNF, why redundancy causes anomalies, and when denormalization actually makes more sense.",
+        "url": "https://podcasts.apple.com/us/podcast/database-normalization-explained-normal-forms-trade-offs/id6808897527?i=1000797273750",
+        "partOfSeries": {
+          "@id": "https://deconcepts.com/#podcast"
+        },
+        "timeRequired": "PT28M39S"
+      },
+      {
+        "@type": "PodcastEpisode",
+        "position": 5,
+        "name": "CAP Theorem Explained",
+        "datePublished": "2026-10-15",
+        "description": "Consistency, Availability, and Partition Tolerance in distributed systems — how CP and AP systems behave under network failures, plus the PACELC extension.",
+        "url": "https://podcasts.apple.com/us/podcast/cap-theorem-explained/id6808897527?i=1000796446613",
+        "partOfSeries": {
+          "@id": "https://deconcepts.com/#podcast"
+        },
+        "timeRequired": "PT10M37S"
+      },
+      {
+        "@type": "PodcastEpisode",
+        "position": 6,
+        "name": "Medallion Architecture Explained",
+        "datePublished": "2026-10-10",
+        "description": "How Bronze, Silver, and Gold layers organize raw data into analytics-ready datasets in modern lakehouses, and how this compares to classic data warehouses.",
+        "url": "https://podcasts.apple.com/us/podcast/medallion-architecture-explained/id6808897527?i=1000794603625",
+        "partOfSeries": {
+          "@id": "https://deconcepts.com/#podcast"
+        },
+        "timeRequired": "PT10M50S"
+      },
+      {
+        "@type": "PodcastEpisode",
+        "position": 7,
+        "name": "Data Systems Requirements: What to Define Before You Build",
+        "datePublished": "2026-09-29",
+        "description": "A checklist of key requirements to nail down before designing a data system — from volume, latency, and RTO/RPO to retention, compliance, and budget.",
+        "url": "https://podcasts.apple.com/us/podcast/data-systems-requirements-what-to-define-before-you-build/id6808897527?i=1000792150509",
+        "partOfSeries": {
+          "@id": "https://deconcepts.com/#podcast"
+        },
+        "timeRequired": "PT21M54S"
+      },
+      {
+        "@type": "PodcastEpisode",
+        "position": 8,
+        "name": "Database Indexes: How They Work and their Main Types",
+        "datePublished": "2026-09-23",
+        "description": "How indexes speed up queries and what they cost on writes — covering B-tree, B+ tree, hash, bitmap, clustered, composite, and covering indexes.",
+        "url": "https://podcasts.apple.com/us/podcast/database-indexes-how-they-work-and-their-main-types/id6808897527?i=1000791315378",
+        "partOfSeries": {
+          "@id": "https://deconcepts.com/#podcast"
+        },
+        "timeRequired": "PT24M41S"
+      },
+      {
+        "@type": "PodcastEpisode",
+        "position": 9,
+        "name": "Apache Airflow: Core Concepts and Building Blocks",
+        "datePublished": "2026-09-16",
+        "description": "What Apache Airflow is, when it makes sense to use it, and how its core building blocks — DAGs, tasks, operators, and runs — fit together.",
+        "url": "https://podcasts.apple.com/us/podcast/apache-airflow-core-concepts-and-building-blocks/id6808897527?i=1000789989490",
+        "partOfSeries": {
+          "@id": "https://deconcepts.com/#podcast"
+        },
+        "timeRequired": "PT29M15S"
+      },
+      {
+        "@type": "PodcastEpisode",
+        "position": 10,
+        "name": "Welcome to Data Engineering Concepts!",
+        "datePublished": "2026-09-05",
+        "description": "An introduction to the podcast: why I started it, who it is for, what topics we will cover, and how each episode breaks down a single data engineering concept.",
+        "url": "https://podcasts.apple.com/us/podcast/welcome-to-data-engineering-concepts/id6808897527?i=1000787970008",
+        "partOfSeries": {
+          "@id": "https://deconcepts.com/#podcast"
+        },
+        "timeRequired": "PT9M36S"
+      }
+    ]
+  }
+}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header>
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="brand-square"></span>
+          <span class="brand-triangle"></span>
+          <span class="brand-circle"></span>
+        </span>
+        <span>Data Engineering Concepts</span>
+      </a>
+      <div class="header-right">
+        <nav class="header-nav" aria-label="Primary">
+          <a class="header-nav-link" href="/episodes/" aria-current="page">Episodes</a>
+        </nav>
+        <span class="header-author">
+          by Dmitrii Polovinkin
+          <a
+            class="header-author-link"
+            href="https://www.linkedin.com/in/dpolovinkin/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Dmitrii Polovinkin on LinkedIn (opens in a new tab)"
+          >↗</a>
+        </span>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-intro">
+        <a class="back-link" href="/">← Back to home</a>
+        <h1>All episodes</h1>
+        <p class="page-intro-copy">
+          10 episodes covering databases, pipelines, tools, and core data engineering concepts — one topic at a time.
+        </p>
+      </section>
+
+      <section class="episodes-section episodes-archive" aria-label="All podcast episodes">
+        <div class="episodes-list" id="episodes-list">
+          <article class="episode-card">
+            <p class="episode-meta">
+              <time class="episode-date" datetime="2026-11-30">Nov 30, 2026</time>
+              <span class="episode-duration">28 min<span class="episode-duration-suffix"> long</span></span>
+            </p>
+            <div class="episode-content">
+              <h3>Slowly Changing Dimensions Explained</h3>
+              <p class="episode-summary">How to track historical changes in dimension tables in Kimball data warehousing — covering SCD Types 0 through 6, surrogate keys, and real-world trade-offs.</p>
+              <div class="episode-links">
+                <a class="episode-link episode-link-apple" href="https://podcasts.apple.com/us/podcast/slowly-changing-dimensions-explained/id6808897527?i=1000804857063" target="_blank" rel="noopener noreferrer" aria-label="Listen to Slowly Changing Dimensions Explained on Apple Podcasts"><svg class="episode-link-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.54 19.35c.26-.88.62-2.07.75-2.6a7.3 7.3 0 1 1 5.58 0c.13.53.49 1.72.75 2.6A10 10 0 0 0 12 2zm0 4.3a5.7 5.7 0 0 0-3.68 10.05c.16-.58.36-1.26.47-1.69a4.1 4.1 0 1 1 6.42 0c.11.43.31 1.11.47 1.69A5.7 5.7 0 0 0 12 6.3zm0 3.7a2.1 2.1 0 1 0 0 4.2 2.1 2.1 0 0 0 0-4.2zm0 5.3c-1.28 0-2.18.92-1.97 2.26l.66 3.72c.13.72.64 1.22 1.31 1.22s1.18-.5 1.31-1.22l.66-3.72c.21-1.34-.69-2.26-1.97-2.26z"/></svg><span>Apple Podcasts</span></a>
+                <a class="episode-link episode-link-spotify" href="https://podcasters.spotify.com/pod/show/polovinkin/episodes/Slowly-Changing-Dimensions-Explained-e3t8vh0" target="_blank" rel="noopener noreferrer" aria-label="Listen to Slowly Changing Dimensions Explained on Spotify"><svg class="episode-link-icon" viewBox="-2 -2 28 28" fill="currentColor" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.72 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg><span>Spotify</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="episode-card">
+            <p class="episode-meta">
+              <time class="episode-date" datetime="2026-11-05">Nov 5, 2026</time>
+              <span class="episode-duration">22 min<span class="episode-duration-suffix"> long</span></span>
+            </p>
+            <div class="episode-content">
+              <h3>Transaction Isolation Levels Explained: Anomalies and How Databases Stay Consistent</h3>
+              <p class="episode-summary">What happens when concurrent transactions hit the same data: dirty reads, lost updates, phantom reads, and the four standard isolation levels that prevent them.</p>
+              <div class="episode-links">
+                <a class="episode-link episode-link-apple" href="https://podcasts.apple.com/us/podcast/transaction-isolation-levels-explained-anomalies-and/id6808897527?i=1000800040799" target="_blank" rel="noopener noreferrer" aria-label="Listen to Transaction Isolation Levels Explained: Anomalies and How Databases Stay Consistent on Apple Podcasts"><svg class="episode-link-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.54 19.35c.26-.88.62-2.07.75-2.6a7.3 7.3 0 1 1 5.58 0c.13.53.49 1.72.75 2.6A10 10 0 0 0 12 2zm0 4.3a5.7 5.7 0 0 0-3.68 10.05c.16-.58.36-1.26.47-1.69a4.1 4.1 0 1 1 6.42 0c.11.43.31 1.11.47 1.69A5.7 5.7 0 0 0 12 6.3zm0 3.7a2.1 2.1 0 1 0 0 4.2 2.1 2.1 0 0 0 0-4.2zm0 5.3c-1.28 0-2.18.92-1.97 2.26l.66 3.72c.13.72.64 1.22 1.31 1.22s1.18-.5 1.31-1.22l.66-3.72c.21-1.34-.69-2.26-1.97-2.26z"/></svg><span>Apple Podcasts</span></a>
+                <a class="episode-link episode-link-spotify" href="https://podcasters.spotify.com/pod/show/polovinkin/episodes/Transaction-Isolation-Levels-Explained-Anomalies-and-How-Databases-Stay-Consistent-e3rd94j" target="_blank" rel="noopener noreferrer" aria-label="Listen to Transaction Isolation Levels Explained: Anomalies and How Databases Stay Consistent on Spotify"><svg class="episode-link-icon" viewBox="-2 -2 28 28" fill="currentColor" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.72 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg><span>Spotify</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="episode-card">
+            <p class="episode-meta">
+              <time class="episode-date" datetime="2026-10-29">Oct 29, 2026</time>
+              <span class="episode-duration">23 min<span class="episode-duration-suffix"> long</span></span>
+            </p>
+            <div class="episode-content">
+              <h3>Database Replication Explained: Types, Strategies &amp; Trade-offs</h3>
+              <p class="episode-summary">How database replication improves availability and read scalability, comparing leader-follower, multi-leader, and leaderless approaches along with their trade-offs.</p>
+              <div class="episode-links">
+                <a class="episode-link episode-link-apple" href="https://podcasts.apple.com/us/podcast/database-replication-explained-types-strategies-trade/id6808897527?i=1000798716159" target="_blank" rel="noopener noreferrer" aria-label="Listen to Database Replication Explained: Types, Strategies &amp; Trade-offs on Apple Podcasts"><svg class="episode-link-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.54 19.35c.26-.88.62-2.07.75-2.6a7.3 7.3 0 1 1 5.58 0c.13.53.49 1.72.75 2.6A10 10 0 0 0 12 2zm0 4.3a5.7 5.7 0 0 0-3.68 10.05c.16-.58.36-1.26.47-1.69a4.1 4.1 0 1 1 6.42 0c.11.43.31 1.11.47 1.69A5.7 5.7 0 0 0 12 6.3zm0 3.7a2.1 2.1 0 1 0 0 4.2 2.1 2.1 0 0 0 0-4.2zm0 5.3c-1.28 0-2.18.92-1.97 2.26l.66 3.72c.13.72.64 1.22 1.31 1.22s1.18-.5 1.31-1.22l.66-3.72c.21-1.34-.69-2.26-1.97-2.26z"/></svg><span>Apple Podcasts</span></a>
+                <a class="episode-link episode-link-spotify" href="https://podcasters.spotify.com/pod/show/polovinkin/episodes/Database-Replication-Explained-Types--Strategies--Trade-offs-e3rbhvj" target="_blank" rel="noopener noreferrer" aria-label="Listen to Database Replication Explained: Types, Strategies &amp; Trade-offs on Spotify"><svg class="episode-link-icon" viewBox="-2 -2 28 28" fill="currentColor" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.72 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg><span>Spotify</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="episode-card">
+            <p class="episode-meta">
+              <time class="episode-date" datetime="2026-10-20">Oct 20, 2026</time>
+              <span class="episode-duration">28 min<span class="episode-duration-suffix"> long</span></span>
+            </p>
+            <div class="episode-content">
+              <h3>Database Normalization Explained: Normal Forms &amp; Trade-offs</h3>
+              <p class="episode-summary">A practical breakdown of 1NF through 5NF and BCNF, why redundancy causes anomalies, and when denormalization actually makes more sense.</p>
+              <div class="episode-links">
+                <a class="episode-link episode-link-apple" href="https://podcasts.apple.com/us/podcast/database-normalization-explained-normal-forms-trade-offs/id6808897527?i=1000797273750" target="_blank" rel="noopener noreferrer" aria-label="Listen to Database Normalization Explained: Normal Forms &amp; Trade-offs on Apple Podcasts"><svg class="episode-link-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.54 19.35c.26-.88.62-2.07.75-2.6a7.3 7.3 0 1 1 5.58 0c.13.53.49 1.72.75 2.6A10 10 0 0 0 12 2zm0 4.3a5.7 5.7 0 0 0-3.68 10.05c.16-.58.36-1.26.47-1.69a4.1 4.1 0 1 1 6.42 0c.11.43.31 1.11.47 1.69A5.7 5.7 0 0 0 12 6.3zm0 3.7a2.1 2.1 0 1 0 0 4.2 2.1 2.1 0 0 0 0-4.2zm0 5.3c-1.28 0-2.18.92-1.97 2.26l.66 3.72c.13.72.64 1.22 1.31 1.22s1.18-.5 1.31-1.22l.66-3.72c.21-1.34-.69-2.26-1.97-2.26z"/></svg><span>Apple Podcasts</span></a>
+                <a class="episode-link episode-link-spotify" href="https://podcasters.spotify.com/pod/show/polovinkin/episodes/Database-Normalization-Explained-Normal-Forms--Trade-offs-e3qq0ks" target="_blank" rel="noopener noreferrer" aria-label="Listen to Database Normalization Explained: Normal Forms &amp; Trade-offs on Spotify"><svg class="episode-link-icon" viewBox="-2 -2 28 28" fill="currentColor" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.72 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg><span>Spotify</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="episode-card">
+            <p class="episode-meta">
+              <time class="episode-date" datetime="2026-10-15">Oct 15, 2026</time>
+              <span class="episode-duration">10 min<span class="episode-duration-suffix"> long</span></span>
+            </p>
+            <div class="episode-content">
+              <h3>CAP Theorem Explained</h3>
+              <p class="episode-summary">Consistency, Availability, and Partition Tolerance in distributed systems — how CP and AP systems behave under network failures, plus the PACELC extension.</p>
+              <div class="episode-links">
+                <a class="episode-link episode-link-apple" href="https://podcasts.apple.com/us/podcast/cap-theorem-explained/id6808897527?i=1000796446613" target="_blank" rel="noopener noreferrer" aria-label="Listen to CAP Theorem Explained on Apple Podcasts"><svg class="episode-link-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.54 19.35c.26-.88.62-2.07.75-2.6a7.3 7.3 0 1 1 5.58 0c.13.53.49 1.72.75 2.6A10 10 0 0 0 12 2zm0 4.3a5.7 5.7 0 0 0-3.68 10.05c.16-.58.36-1.26.47-1.69a4.1 4.1 0 1 1 6.42 0c.11.43.31 1.11.47 1.69A5.7 5.7 0 0 0 12 6.3zm0 3.7a2.1 2.1 0 1 0 0 4.2 2.1 2.1 0 0 0 0-4.2zm0 5.3c-1.28 0-2.18.92-1.97 2.26l.66 3.72c.13.72.64 1.22 1.31 1.22s1.18-.5 1.31-1.22l.66-3.72c.21-1.34-.69-2.26-1.97-2.26z"/></svg><span>Apple Podcasts</span></a>
+                <a class="episode-link episode-link-spotify" href="https://podcasters.spotify.com/pod/show/polovinkin/episodes/CAP-Theorem-Explained-e3q9j8d" target="_blank" rel="noopener noreferrer" aria-label="Listen to CAP Theorem Explained on Spotify"><svg class="episode-link-icon" viewBox="-2 -2 28 28" fill="currentColor" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.72 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg><span>Spotify</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="episode-card">
+            <p class="episode-meta">
+              <time class="episode-date" datetime="2026-10-10">Oct 10, 2026</time>
+              <span class="episode-duration">10 min<span class="episode-duration-suffix"> long</span></span>
+            </p>
+            <div class="episode-content">
+              <h3>Medallion Architecture Explained</h3>
+              <p class="episode-summary">How Bronze, Silver, and Gold layers organize raw data into analytics-ready datasets in modern lakehouses, and how this compares to classic data warehouses.</p>
+              <div class="episode-links">
+                <a class="episode-link episode-link-apple" href="https://podcasts.apple.com/us/podcast/medallion-architecture-explained/id6808897527?i=1000794603625" target="_blank" rel="noopener noreferrer" aria-label="Listen to Medallion Architecture Explained on Apple Podcasts"><svg class="episode-link-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.54 19.35c.26-.88.62-2.07.75-2.6a7.3 7.3 0 1 1 5.58 0c.13.53.49 1.72.75 2.6A10 10 0 0 0 12 2zm0 4.3a5.7 5.7 0 0 0-3.68 10.05c.16-.58.36-1.26.47-1.69a4.1 4.1 0 1 1 6.42 0c.11.43.31 1.11.47 1.69A5.7 5.7 0 0 0 12 6.3zm0 3.7a2.1 2.1 0 1 0 0 4.2 2.1 2.1 0 0 0 0-4.2zm0 5.3c-1.28 0-2.18.92-1.97 2.26l.66 3.72c.13.72.64 1.22 1.31 1.22s1.18-.5 1.31-1.22l.66-3.72c.21-1.34-.69-2.26-1.97-2.26z"/></svg><span>Apple Podcasts</span></a>
+                <a class="episode-link episode-link-spotify" href="https://podcasters.spotify.com/pod/show/polovinkin/episodes/Medallion-Architecture-Explained-e3q9hhv" target="_blank" rel="noopener noreferrer" aria-label="Listen to Medallion Architecture Explained on Spotify"><svg class="episode-link-icon" viewBox="-2 -2 28 28" fill="currentColor" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.72 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg><span>Spotify</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="episode-card">
+            <p class="episode-meta">
+              <time class="episode-date" datetime="2026-09-29">Sep 29, 2026</time>
+              <span class="episode-duration">21 min<span class="episode-duration-suffix"> long</span></span>
+            </p>
+            <div class="episode-content">
+              <h3>Data Systems Requirements: What to Define Before You Build</h3>
+              <p class="episode-summary">A checklist of key requirements to nail down before designing a data system — from volume, latency, and RTO/RPO to retention, compliance, and budget.</p>
+              <div class="episode-links">
+                <a class="episode-link episode-link-apple" href="https://podcasts.apple.com/us/podcast/data-systems-requirements-what-to-define-before-you-build/id6808897527?i=1000792150509" target="_blank" rel="noopener noreferrer" aria-label="Listen to Data Systems Requirements: What to Define Before You Build on Apple Podcasts"><svg class="episode-link-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.54 19.35c.26-.88.62-2.07.75-2.6a7.3 7.3 0 1 1 5.58 0c.13.53.49 1.72.75 2.6A10 10 0 0 0 12 2zm0 4.3a5.7 5.7 0 0 0-3.68 10.05c.16-.58.36-1.26.47-1.69a4.1 4.1 0 1 1 6.42 0c.11.43.31 1.11.47 1.69A5.7 5.7 0 0 0 12 6.3zm0 3.7a2.1 2.1 0 1 0 0 4.2 2.1 2.1 0 0 0 0-4.2zm0 5.3c-1.28 0-2.18.92-1.97 2.26l.66 3.72c.13.72.64 1.22 1.31 1.22s1.18-.5 1.31-1.22l.66-3.72c.21-1.34-.69-2.26-1.97-2.26z"/></svg><span>Apple Podcasts</span></a>
+                <a class="episode-link episode-link-spotify" href="https://podcasters.spotify.com/pod/show/polovinkin/episodes/Data-Systems-Requirements-What-to-Define-Before-You-Build-e3pdqdp" target="_blank" rel="noopener noreferrer" aria-label="Listen to Data Systems Requirements: What to Define Before You Build on Spotify"><svg class="episode-link-icon" viewBox="-2 -2 28 28" fill="currentColor" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.72 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg><span>Spotify</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="episode-card">
+            <p class="episode-meta">
+              <time class="episode-date" datetime="2026-09-23">Sep 23, 2026</time>
+              <span class="episode-duration">24 min<span class="episode-duration-suffix"> long</span></span>
+            </p>
+            <div class="episode-content">
+              <h3>Database Indexes: How They Work and their Main Types</h3>
+              <p class="episode-summary">How indexes speed up queries and what they cost on writes — covering B-tree, B+ tree, hash, bitmap, clustered, composite, and covering indexes.</p>
+              <div class="episode-links">
+                <a class="episode-link episode-link-apple" href="https://podcasts.apple.com/us/podcast/database-indexes-how-they-work-and-their-main-types/id6808897527?i=1000791315378" target="_blank" rel="noopener noreferrer" aria-label="Listen to Database Indexes: How They Work and their Main Types on Apple Podcasts"><svg class="episode-link-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.54 19.35c.26-.88.62-2.07.75-2.6a7.3 7.3 0 1 1 5.58 0c.13.53.49 1.72.75 2.6A10 10 0 0 0 12 2zm0 4.3a5.7 5.7 0 0 0-3.68 10.05c.16-.58.36-1.26.47-1.69a4.1 4.1 0 1 1 6.42 0c.11.43.31 1.11.47 1.69A5.7 5.7 0 0 0 12 6.3zm0 3.7a2.1 2.1 0 1 0 0 4.2 2.1 2.1 0 0 0 0-4.2zm0 5.3c-1.28 0-2.18.92-1.97 2.26l.66 3.72c.13.72.64 1.22 1.31 1.22s1.18-.5 1.31-1.22l.66-3.72c.21-1.34-.69-2.26-1.97-2.26z"/></svg><span>Apple Podcasts</span></a>
+                <a class="episode-link episode-link-spotify" href="https://podcasters.spotify.com/pod/show/polovinkin/episodes/Database-Indexes-How-They-Work-and-their-Main-Types-e3p9qb2" target="_blank" rel="noopener noreferrer" aria-label="Listen to Database Indexes: How They Work and their Main Types on Spotify"><svg class="episode-link-icon" viewBox="-2 -2 28 28" fill="currentColor" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.72 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg><span>Spotify</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="episode-card">
+            <p class="episode-meta">
+              <time class="episode-date" datetime="2026-09-16">Sep 16, 2026</time>
+              <span class="episode-duration">29 min<span class="episode-duration-suffix"> long</span></span>
+            </p>
+            <div class="episode-content">
+              <h3>Apache Airflow: Core Concepts and Building Blocks</h3>
+              <p class="episode-summary">What Apache Airflow is, when it makes sense to use it, and how its core building blocks — DAGs, tasks, operators, and runs — fit together.</p>
+              <div class="episode-links">
+                <a class="episode-link episode-link-apple" href="https://podcasts.apple.com/us/podcast/apache-airflow-core-concepts-and-building-blocks/id6808897527?i=1000789989490" target="_blank" rel="noopener noreferrer" aria-label="Listen to Apache Airflow: Core Concepts and Building Blocks on Apple Podcasts"><svg class="episode-link-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.54 19.35c.26-.88.62-2.07.75-2.6a7.3 7.3 0 1 1 5.58 0c.13.53.49 1.72.75 2.6A10 10 0 0 0 12 2zm0 4.3a5.7 5.7 0 0 0-3.68 10.05c.16-.58.36-1.26.47-1.69a4.1 4.1 0 1 1 6.42 0c.11.43.31 1.11.47 1.69A5.7 5.7 0 0 0 12 6.3zm0 3.7a2.1 2.1 0 1 0 0 4.2 2.1 2.1 0 0 0 0-4.2zm0 5.3c-1.28 0-2.18.92-1.97 2.26l.66 3.72c.13.72.64 1.22 1.31 1.22s1.18-.5 1.31-1.22l.66-3.72c.21-1.34-.69-2.26-1.97-2.26z"/></svg><span>Apple Podcasts</span></a>
+                <a class="episode-link episode-link-spotify" href="https://podcasters.spotify.com/pod/show/polovinkin/episodes/Apache-Airflow-Core-Concepts-and-Building-Blocks-e3ottkj" target="_blank" rel="noopener noreferrer" aria-label="Listen to Apache Airflow: Core Concepts and Building Blocks on Spotify"><svg class="episode-link-icon" viewBox="-2 -2 28 28" fill="currentColor" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.72 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg><span>Spotify</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="episode-card">
+            <p class="episode-meta">
+              <time class="episode-date" datetime="2026-09-05">Sep 5, 2026</time>
+              <span class="episode-duration">9 min<span class="episode-duration-suffix"> long</span></span>
+            </p>
+            <div class="episode-content">
+              <h3>Welcome to Data Engineering Concepts!</h3>
+              <p class="episode-summary">An introduction to the podcast: why I started it, who it is for, what topics we will cover, and how each episode breaks down a single data engineering concept.</p>
+              <div class="episode-links">
+                <a class="episode-link episode-link-apple" href="https://podcasts.apple.com/us/podcast/welcome-to-data-engineering-concepts/id6808897527?i=1000787970008" target="_blank" rel="noopener noreferrer" aria-label="Listen to Welcome to Data Engineering Concepts! on Apple Podcasts"><svg class="episode-link-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.54 19.35c.26-.88.62-2.07.75-2.6a7.3 7.3 0 1 1 5.58 0c.13.53.49 1.72.75 2.6A10 10 0 0 0 12 2zm0 4.3a5.7 5.7 0 0 0-3.68 10.05c.16-.58.36-1.26.47-1.69a4.1 4.1 0 1 1 6.42 0c.11.43.31 1.11.47 1.69A5.7 5.7 0 0 0 12 6.3zm0 3.7a2.1 2.1 0 1 0 0 4.2 2.1 2.1 0 0 0 0-4.2zm0 5.3c-1.28 0-2.18.92-1.97 2.26l.66 3.72c.13.72.64 1.22 1.31 1.22s1.18-.5 1.31-1.22l.66-3.72c.21-1.34-.69-2.26-1.97-2.26z"/></svg><span>Apple Podcasts</span></a>
+                <a class="episode-link episode-link-spotify" href="https://podcasters.spotify.com/pod/show/polovinkin/episodes/Welcome-to-Data-Engineering-Concepts-e3oc8ne" target="_blank" rel="noopener noreferrer" aria-label="Listen to Welcome to Data Engineering Concepts! on Spotify"><svg class="episode-link-icon" viewBox="-2 -2 28 28" fill="currentColor" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.72 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg><span>Spotify</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <div class="support-section">
+        <a
+          class="support-button"
+          href="https://buymeacoffee.com/polovinkin"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span aria-hidden="true">☕</span>
+          <span>Support DE Concepts</span>
+        </a>
+      </div>
+    </main>
+
+    <footer>
+      <p>© <span id="year">2026</span> Dmitrii Polovinkin</p>
+      <p class="legal">Apple and Apple Podcasts are trademarks of Apple Inc., registered in the U.S. and other countries.</p>
+    </footer>
+  </body>
+</html>
