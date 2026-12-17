@@ -109,6 +109,7 @@
   },
   {
     "guid": "85f3bb1e-dcaf-4f88-915e-cbddc44ea4ee",
+    "pilot": true,
     "title": "Welcome to Data Engineering Concepts!",
     "date": "2026-09-05",
     "duration": "00:09:36",

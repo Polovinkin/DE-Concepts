@@ -114,12 +114,35 @@ def format_iso_duration(raw: str) -> str | None:
     return out
 
 
-def render_episode_card(episode: dict) -> str:
+def assign_episode_labels(episodes: list[dict]) -> list[tuple[dict, str, int | None]]:
+    """Return episodes (newest-first) paired with display label and numeric episode number."""
+    chronological = sorted(episodes, key=lambda ep: ep["date"])
+    counter = 0
+    labeled_by_id: dict[int, tuple[str, int | None]] = {}
+    for ep in chronological:
+        if ep.get("pilot"):
+            labeled_by_id[id(ep)] = ("Pilot", 0)
+        elif ep.get("number") is not None:
+            raw = ep["number"]
+            if isinstance(raw, int):
+                labeled_by_id[id(ep)] = (f"#{raw}", raw)
+            else:
+                labeled_by_id[id(ep)] = (str(raw), None)
+        else:
+            counter += 1
+            labeled_by_id[id(ep)] = (f"#{counter}", counter)
+
+    newest_first = list(reversed(chronological))
+    return [(ep, *labeled_by_id[id(ep)]) for ep in newest_first]
+
+
+def render_episode_card(episode: dict, number_label: str) -> str:
     title = html.escape(episode["title"].strip())
     summary = html.escape(episode.get("summary", "").strip())
     iso_date = episode["date"].strip()
     date_label = html.escape(format_date(iso_date))
     duration_label = html.escape(format_duration(episode.get("duration", "")))
+    safe_number = html.escape(number_label)
     links = episode.get("links") or {}
 
     link_items: list[str] = []
@@ -149,7 +172,10 @@ def render_episode_card(episode: dict) -> str:
         '          <article class="episode-card">\n'
         '            <p class="episode-meta">\n'
         f'              <time class="episode-date" datetime="{html.escape(iso_date, quote=True)}">{date_label}</time>\n'
-        f'              <span class="episode-duration">{duration_label}<span class="episode-duration-suffix"> long</span></span>\n'
+        '              <span class="episode-badges">\n'
+        f'                <span class="episode-number">{safe_number}</span>\n'
+        f'                <span class="episode-duration">{duration_label}<span class="episode-duration-suffix"> long</span></span>\n'
+        "              </span>\n"
         "            </p>\n"
         '            <div class="episode-content">\n'
         f"              <h3>{title}</h3>"
@@ -160,9 +186,9 @@ def render_episode_card(episode: dict) -> str:
     )
 
 
-def build_episodes_jsonld(episodes: list[dict]) -> str:
+def build_episodes_jsonld(labeled_episodes: list[tuple[dict, str, int | None]]) -> str:
     item_list = []
-    for idx, ep in enumerate(episodes, start=1):
+    for idx, (ep, _label, ep_num) in enumerate(labeled_episodes, start=1):
         links = ep.get("links") or {}
         primary_url = (links.get("apple") or links.get("spotify") or links.get("youtube") or f"{SITE_URL}/episodes/").strip()
         entry: dict = {
@@ -174,6 +200,8 @@ def build_episodes_jsonld(episodes: list[dict]) -> str:
             "url": primary_url,
             "partOfSeries": {"@id": f"{SITE_URL}/#podcast"},
         }
+        if ep_num is not None and ep_num > 0:
+            entry["episodeNumber"] = ep_num
         iso_dur = format_iso_duration(ep.get("duration", ""))
         if iso_dur:
             entry["timeRequired"] = iso_dur
@@ -187,7 +215,7 @@ def build_episodes_jsonld(episodes: list[dict]) -> str:
         "isPartOf": {"@id": f"{SITE_URL}/#website"},
         "mainEntity": {
             "@type": "ItemList",
-            "numberOfItems": len(episodes),
+            "numberOfItems": len(labeled_episodes),
             "itemListElement": item_list,
         },
     }
@@ -225,19 +253,25 @@ def render_template(template_text: str, replacements: dict[str, str]) -> str:
 
 def build() -> None:
     episodes = json.loads(DATA_FILE.read_text(encoding="utf-8"))
-    episodes.sort(key=lambda ep: ep["date"], reverse=True)
+    labeled_episodes = assign_episode_labels(episodes)
 
     css_version = file_hash(DIST_DIR / "styles.css")
     js_version = file_hash(DIST_DIR / "script.js")
 
-    latest_html = "\n".join(render_episode_card(ep) for ep in episodes[:HOME_EPISODE_LIMIT])
-    all_html = "\n".join(render_episode_card(ep) for ep in episodes)
-    episodes_jsonld = build_episodes_jsonld(episodes)
+    latest_html = "\n".join(
+        render_episode_card(ep, label)
+        for ep, label, _num in labeled_episodes[:HOME_EPISODE_LIMIT]
+    )
+    all_html = "\n".join(
+        render_episode_card(ep, label)
+        for ep, label, _num in labeled_episodes
+    )
+    episodes_jsonld = build_episodes_jsonld(labeled_episodes)
 
     common = {
         "CSS_VERSION": css_version,
         "JS_VERSION": js_version,
-        "EPISODE_COUNT": str(len(episodes)),
+        "EPISODE_COUNT": str(len(labeled_episodes)),
     }
 
     home_template = (SRC_DIR / "index.html").read_text(encoding="utf-8")
@@ -263,12 +297,12 @@ def build() -> None:
     )
     (episodes_dir / "index.html").write_text(episodes_html, encoding="utf-8")
 
-    latest_date = episodes[0]["date"] if episodes else dt.date.today().isoformat()
+    latest_date = labeled_episodes[0][0]["date"] if labeled_episodes else dt.date.today().isoformat()
     (DIST_DIR / "sitemap.xml").write_text(build_sitemap(latest_date), encoding="utf-8")
 
     print(
-        f"Built {len(episodes)} episodes "
-        f"(home: {min(len(episodes), HOME_EPISODE_LIMIT)}, archive: {len(episodes)}) "
+        f"Built {len(labeled_episodes)} episodes "
+        f"(home: {min(len(labeled_episodes), HOME_EPISODE_LIMIT)}, archive: {len(labeled_episodes)}) "
         f"[css={css_version}, js={js_version}]"
     )
 
